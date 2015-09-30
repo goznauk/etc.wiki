@@ -1,6 +1,6 @@
 Contents
 
-[1. Android Threads](###1.)
+[1. Android Threads](#1.)
     1.1. UI, Binder, Background Thread
     1.2. Blocking UI Thread and ANR
 
